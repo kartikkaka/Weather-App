@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #74ebd5, #acb6e5);
+}
+
+.app {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.weather-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.search input {
+  padding: 8px;
+  width: 70%;
+  border-radius: 20px;
+  border-color: chartreuse;
+}
+
+.search button {
+  padding: 8px;
+  margin-left: 5px;
+  cursor: pointer;
+  color: rgb(255, 255, 255);
+  border-radius: 20px;
+  background-color: rgb(108, 188, 82);
+   border-color: rgb(25, 225, 22);
+}
+
+.result img {
+  width: 90px;
+}
+
+.extra {
+  font-size: 14px;
+}
+
+.date {
+  font-size: 14px;
+  color: gray;
+}
+
+.error {
+  color: red;
+}
